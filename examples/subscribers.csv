@@ -1,0 +1,7 @@
+subscriber_id,name,phone,package,monthly_fee,expiry_date,status,collector,reseller,connection_date,device_count,allowed_devices,commission_pct
+S001,Rahim Uddin,01711000001,20 Mbps,800,2027-01-31,active,Karim,Area-A,2026-06-01,1,1,10
+S002,Fatema Begum,01811000002,10 Mbps,600,2026-12-20,active,Karim,Area-A,2026-03-01,1,1,10
+S003,Arif Chowdhury,+8801911000003,20 Mbps,800,2027-01-31,suspended,Karim,Area-A,2026-08-01,1,1,10
+S004,Nusrat Jahan,01611000004,15 Mbps,700,2027-01-03,active,Selim,Area-B,2026-09-01,3,1,15
+S005,Tanvir Hasan,01511000005,10 Mbps,600,2027-01-31,active,Selim,Area-B,2026-10-01,1,1,15
+S006,Old Customer,01311000006,10 Mbps,600,2027-01-31,disconnected,Selim,Area-B,2025-01-01,1,1,15

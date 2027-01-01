@@ -1,0 +1,6 @@
+payment_id,subscriber_id,amount,date,method,collector,trx_id,period
+P001,S001,800,2027-01-01,cash,Karim,,2027-01
+P002,S003,800,2027-01-01,bkash,,TXN1001,2027-01
+P003,S004,350,2027-01-01,cash,Selim,,2027-01
+P004,S005,600,2026-11-15,cash,Selim,,2026-11
+P005,S999,600,2027-01-01,bkash,,TXN1001,2027-01
