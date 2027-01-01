@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isp-line-guard"
+version = "0.1.0"
+description = "Offline audit of local ISP subscriber billing: expired-but-active lines, wrong cutoffs, collector cash, reseller dues."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "isp", "billing", "audit", "broadband", "small-business"]
+
+[project.scripts]
+isp-line-guard = "isp_line_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["isp_line_guard*"]
