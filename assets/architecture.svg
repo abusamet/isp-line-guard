@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="ISP Line Guard architecture">
+<rect width="1280" height="420" fill="#071528"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff" text-anchor="middle">
+<rect x="40" y="70" width="250" height="90" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="165" y="110">subscribers.csv</text><text x="165" y="140" font-size="17" fill="#cbd5e1">package · fee · expiry</text>
+<rect x="40" y="190" width="250" height="90" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="165" y="230">payments.csv</text><text x="165" y="260" font-size="17" fill="#cbd5e1">cash · bKash · TrxID</text>
+<rect x="40" y="310" width="250" height="80" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="165" y="345">handovers.csv</text><text x="165" y="372" font-size="17" fill="#cbd5e1">collector cash</text>
+<rect x="430" y="150" width="330" height="130" rx="16" fill="#123a63" stroke="#2dd4bf"/><text x="595" y="200" font-weight="700">Audit engine</text><text x="595" y="235" font-size="18" fill="#cbd5e1">leaks · cutoffs · duplicates</text><text x="595" y="262" font-size="18" fill="#cbd5e1">collectors · resellers</text>
+<rect x="900" y="70" width="330" height="90" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="1065" y="110">Action list</text><text x="1065" y="140" font-size="17" fill="#cbd5e1">collect · restore · suspend-review</text>
+<rect x="900" y="190" width="330" height="90" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="1065" y="230">EN / BN reminders</text><text x="1065" y="260" font-size="17" fill="#cbd5e1">masked phone numbers</text>
+<rect x="900" y="310" width="330" height="80" rx="14" fill="#0d2b4d" stroke="#c9a227"/><text x="1065" y="345">Text · JSON · CSV</text><text x="1065" y="372" font-size="17" fill="#cbd5e1">strict exit for automation</text>
+</g>
+<g stroke="#c9a227" stroke-width="3" fill="none"><path d="M290 115 L430 190"/><path d="M290 235 L430 220"/><path d="M290 350 L430 255"/><path d="M760 190 L900 115"/><path d="M760 220 L900 235"/><path d="M760 255 L900 350"/></g>
+</svg>
